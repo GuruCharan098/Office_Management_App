@@ -1,0 +1,10 @@
+.footer {
+    background: #fff;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    padding: 15px;
+}
+
+.footer p {
+    color: #64748b;
+}

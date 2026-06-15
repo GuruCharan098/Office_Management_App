@@ -1,0 +1,127 @@
+.navbar {
+    height: 58px;
+    background: #f8fafc;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 18px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-title h2 {
+    margin-left: 5px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+
+/* Right Section */
+
+.navbar-right {
+    margin-left: auto;
+    margin-right: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Icons */
+
+.icon-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 12px;
+    background: #0A0A0A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.icon-btn svg {
+    font-size: 20px;
+    color: #ffffff;
+    transition: all 0.25s ease;
+}
+
+
+/* Notification */
+
+.icon-btn:hover {
+    background: #6495ED;
+    transform: translateY(-2px) scale(1.08);
+    box-shadow: 0 4px 12px rgba(100, 149, 237, 0.35);
+}
+
+
+/* Profile */
+
+.profile-btn:hover {
+    background: #6495ED;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+}
+
+
+/* Logout */
+
+.logout-icon:hover {
+    background: #6495ED;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+}
+
+
+/* Active Click Effect */
+
+.icon-btn:active {
+    transform: scale(0.92);
+}
+
+
+/* Notification Badge */
+
+.notification-btn {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #ef4444;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 9px;
+    font-weight: 600;
+    border: 2px solid #2563eb;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .navbar {
+        height: 54px;
+        padding: 0 12px;
+    }
+    .navbar-right {
+        gap: 8px;
+    }
+    .icon-btn {
+        width: 34px;
+        height: 34px;
+    }
+    .icon-btn svg {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,280 @@
+.global-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.global-table {
+    background: #ffffff;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: 0;
+}
+
+.global-table thead {
+    background: #ffffff;
+    color: #ffffff;
+}
+
+.global-table th {
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.global-table td {
+    padding: 14px;
+    vertical-align: middle;
+    font-size: 14px;
+}
+
+.global-table tbody tr {
+    transition: all 0.25s ease;
+}
+
+.global-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.sortable {
+    cursor: pointer;
+    -webkit-user-select: none;
+    user-select: none;
+    transition: background 0.2s ease;
+}
+
+.sortable:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.th-content {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.sortable:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.action-column {
+    text-align: center;
+    width: 120px;
+}
+
+.checkbox-column {
+    width: 70px;
+    text-align: center;
+}
+
+
+/* Section Wrapper */
+
+.global-section {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+
+/* Expand / Collapse Header */
+
+.global-section-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    background: cadetblue;
+    border-radius: 2px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    user-select: none;
+    transition: all 0.2s ease;
+}
+
+
+/* Arrow Icon */
+
+.arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: #1e293b;
+    transition: transform 0.2s ease;
+}
+
+.global-section-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+
+/* =========================
+   Action Buttons
+========================= */
+
+.add-btn {
+    height: 45px;
+    padding: 0 20px;
+    border-radius: 10px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.action-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 8px;
+    margin-right: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.25s ease;
+}
+
+.action-btn svg {
+    font-size: 16px;
+}
+
+.edit-btn {
+    background: #e0f2fe;
+    color: #0284c7;
+}
+
+.edit-btn:hover {
+    background: #0284c7;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   Search Box
+========================= */
+
+.search-container {
+    position: relative;
+    width: 350px;
+}
+
+.search-container input {
+    height: 45px;
+    padding-left: 42px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    box-shadow: none;
+}
+
+.search-container input:focus {
+    border-color: #6495ED;
+    box-shadow: 0 0 0 0.15rem rgba(100, 149, 237, 0.2);
+}
+
+.search-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #6b7280;
+}
+
+
+/* =========================
+   Responsive Table
+========================= */
+
+.table-responsive {
+    border-radius: 12px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 768px) {
+    .global-table-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .search-container {
+        width: 100%;
+    }
+    .add-btn {
+        width: 100%;
+    }
+    .global-table {
+        min-width: 900px;
+    }
+}
+
+
+/* ================= TOASTIFY CUSTOM STYLE ================= */
+
+.Toastify__toast {
+    border-radius: 10px !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    padding: 12px 16px !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+
+/* success toast */
+
+.Toastify__toast--success {
+    background: #16a34a !important;
+    color: white !important;
+}
+
+
+/* error toast */
+
+.Toastify__toast--error {
+    background: #ef4444 !important;
+    color: white !important;
+}
+
+
+/* warning toast */
+
+.Toastify__toast--warning {
+    background: #f59e0b !important;
+    color: white !important;
+}
+
+
+/* info toast */
+
+.Toastify__toast--info {
+    background: #3b82f6 !important;
+    color: white !important;
+}
+
+
+/* progress bar */
+
+.Toastify__progress-bar {
+    background: rgba(255, 255, 255, 0.7) !important;
+}
