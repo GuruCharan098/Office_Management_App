@@ -3,6 +3,7 @@ C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_Backen
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\ConfigPack\JwtUtil.java
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\ConfigPack\PasswordConfig.java
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\ConfigPack\SecurityConfig.java
+C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\ConfigPack\WebConfig.java
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\ControllerPack\AttendanceController.java
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\ControllerPack\AuthController.java
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\ControllerPack\LeaveController.java
@@ -21,6 +22,7 @@ C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_Backen
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\DTOPack\TaskPointDTO.java
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\DTOPack\UserDTO.java
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\EntityPack\Attendance.java
+C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\EntityPack\AttendanceStatus.java
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\EntityPack\LeaveRequest.java
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\EntityPack\LeaveStatus.java
 C:\Users\EXCELR\eclipse-workspace\Office_Management_App\Office_Management_BackendApp\src\main\java\BackendApp\EntityPack\Role.java
