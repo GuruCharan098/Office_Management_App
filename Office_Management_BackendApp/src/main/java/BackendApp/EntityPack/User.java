@@ -31,6 +31,9 @@ public class User {
     private LocalDate joiningDate;
 
     private Boolean active = true;
+    
+    @Column(columnDefinition = "LONGTEXT")
+    private String profileImage;
 
     @Enumerated(EnumType.STRING)
     private Role role;
@@ -127,7 +130,18 @@ public class User {
     public void setActive(Boolean active) {
         this.active = active;
     }
+    
+    public String getProfileImage() {
+        return profileImage;
+    }
 
+    public void setProfileImage(String profileImage) {
+        if (profileImage != null) {
+            this.profileImage = profileImage.replace("\"", "").trim();
+        } else {
+            this.profileImage = null;
+        }
+    }
     public Role getRole() {
         return role;
     }

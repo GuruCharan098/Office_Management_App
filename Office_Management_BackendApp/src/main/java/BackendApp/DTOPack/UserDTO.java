@@ -8,6 +8,7 @@ public class UserDTO {
     private String email;
     private String password;
     private Role role;
+    private String profileImage;
 
     public UserDTO() {
     }
@@ -42,5 +43,13 @@ public class UserDTO {
 
     public void setRole(Role role) {
         this.role = role;
+    }
+    
+    public String getProfileImage() {
+        return profileImage;
+    }
+
+    public void setProfileImage(String profileImage) {
+        this.profileImage = profileImage;
     }
 }

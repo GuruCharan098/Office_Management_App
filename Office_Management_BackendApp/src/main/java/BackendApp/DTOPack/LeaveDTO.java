@@ -10,31 +10,40 @@ public class LeaveDTO {
 
     private String employeeName;
 
-    private String reason;
+    private String leaveType;
 
     private LocalDate startDate;
 
     private LocalDate endDate;
+
+    private long totalDays;
+
+    private String reason;
 
     private String status;
 
     public LeaveDTO() {
     }
 
-    public LeaveDTO(Long id,
-                    Long userId,
-                    String employeeName,
-                    String reason,
-                    LocalDate startDate,
-                    LocalDate endDate,
-                    String status) {
+    public LeaveDTO(
+            Long id,
+            Long userId,
+            String employeeName,
+            String leaveType,
+            LocalDate startDate,
+            LocalDate endDate,
+            long totalDays,
+            String reason,
+            String status) {
 
         this.id = id;
         this.userId = userId;
         this.employeeName = employeeName;
-        this.reason = reason;
+        this.leaveType = leaveType;
         this.startDate = startDate;
         this.endDate = endDate;
+        this.totalDays = totalDays;
+        this.reason = reason;
         this.status = status;
     }
 
@@ -62,12 +71,12 @@ public class LeaveDTO {
         this.employeeName = employeeName;
     }
 
-    public String getReason() {
-        return reason;
+    public String getLeaveType() {
+        return leaveType;
     }
 
-    public void setReason(String reason) {
-        this.reason = reason;
+    public void setLeaveType(String leaveType) {
+        this.leaveType = leaveType;
     }
 
     public LocalDate getStartDate() {
@@ -84,6 +93,22 @@ public class LeaveDTO {
 
     public void setEndDate(LocalDate endDate) {
         this.endDate = endDate;
+    }
+
+    public long getTotalDays() {
+        return totalDays;
+    }
+
+    public void setTotalDays(long totalDays) {
+        this.totalDays = totalDays;
+    }
+
+    public String getReason() {
+        return reason;
+    }
+
+    public void setReason(String reason) {
+        this.reason = reason;
     }
 
     public String getStatus() {

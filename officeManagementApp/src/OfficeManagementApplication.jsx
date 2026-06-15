@@ -5,7 +5,16 @@ import AppRoutes from "./routes/AppRoutes";
 function OfficeManagementApplication() {
   return (
     <>
-      <ToastContainer />
+      <ToastContainer
+        position="top-right"
+        autoClose={3000}
+        hideProgressBar={false}
+        newestOnTop
+        closeOnClick
+        pauseOnHover
+        draggable
+        theme="light"
+      />
       <AppRoutes />
     </>
   );

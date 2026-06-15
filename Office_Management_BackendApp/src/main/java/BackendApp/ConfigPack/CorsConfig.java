@@ -3,8 +3,8 @@ package BackendApp.ConfigPack;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.cors.CorsConfiguration;
+import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
-import org.springframework.web.filter.CorsFilter;
 
 import java.util.List;
 
@@ -12,23 +12,30 @@ import java.util.List;
 public class CorsConfig {
 
     @Bean
-    public CorsFilter corsFilter() {
+    public CorsConfigurationSource corsConfigurationSource() {
 
         CorsConfiguration config = new CorsConfiguration();
 
-        // React front-end URL (react default port)
+        // ================= FRONTEND =================
         config.setAllowedOrigins(List.of("http://localhost:5173"));
 
-        // Allow common HTTP methods
-        config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
+        // ================= METHODS =================
+        config.setAllowedMethods(List.of(
+                "GET",
+                "POST",
+                "PUT",
+                "DELETE",
+                "PATCH",
+                "OPTIONS"
+        ));
 
-        // Allow all headers (Authorization needed for JWT)
+        // ================= HEADERS =================
         config.setAllowedHeaders(List.of("*"));
 
-        // Allow credentials (JWT / cookies)
+        // ================= JWT SUPPORT =================
         config.setAllowCredentials(true);
 
-        // Expose headers (optional but useful for JWT applications)
+        // ================= EXPOSE HEADERS =================
         config.setExposedHeaders(List.of("Authorization"));
 
         UrlBasedCorsConfigurationSource source =
@@ -36,6 +43,6 @@ public class CorsConfig {
 
         source.registerCorsConfiguration("/**", config);
 
-        return new CorsFilter(source);
+        return source;
     }
 }

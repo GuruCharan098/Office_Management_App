@@ -43,6 +43,11 @@ public class SecurityConfig {
                     "/error"
                 ).permitAll()
 
+                // 🔥 FIX: PROFILE IMAGES / UPLOADS PUBLIC ACCESS
+                .requestMatchers(
+                    "/uploads/**"
+                ).permitAll()
+
                 // Swagger (optional)
                 .requestMatchers(
                     "/swagger-ui/**",

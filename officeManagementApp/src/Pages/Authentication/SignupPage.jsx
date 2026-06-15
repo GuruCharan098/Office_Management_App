@@ -3,6 +3,7 @@ import { useDispatch } from "react-redux";
 import { signupUser } from "../../redux/authSlice";
 import { useNavigate, Link } from "react-router-dom";
 import { FaUserPlus } from "react-icons/fa";
+import { toast } from "react-toastify";
 
 const Signup = () => {
   const dispatch = useDispatch();
@@ -33,7 +34,7 @@ const Signup = () => {
       const result = await dispatch(signupUser(form));
 
       if (!result.error) {
-        alert("Account Created Successfully");
+        toast.success("Account Created Successfully");
         navigate("/login");
       }
     } catch (error) {

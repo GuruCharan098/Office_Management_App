@@ -10,8 +10,11 @@
     z-index: 100;
 }
 
-.navbar-title {
+.navbar-title h2 {
     margin-left: 5px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
 }
 
 

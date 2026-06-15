@@ -16,6 +16,7 @@ public class UserService {
 
     @Autowired
     private PasswordEncoder passwordEncoder;
+    
 
     public User createUser(User user) {
 
@@ -48,6 +49,10 @@ public class UserService {
             existing.setActive(user.getActive());
             existing.setRole(user.getRole());
 
+            if(user.getProfileImage() != null ) {
+            	existing.setProfileImage(user.getProfileImage());
+            }
+          	
             if (user.getPassword() != null &&
                 !user.getPassword().isBlank()) {
 

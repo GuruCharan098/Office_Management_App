@@ -3,6 +3,7 @@ import { useDispatch } from "react-redux";
 import { loginUser } from "../../redux/authSlice";
 import { useNavigate, Link } from "react-router-dom";
 import { FaSignInAlt } from "react-icons/fa";
+import { toast } from "react-toastify";
 
 const Login = () => {
   const dispatch = useDispatch();
@@ -26,7 +27,7 @@ const Login = () => {
       if (res.payload?.token) {
         localStorage.setItem("token", res.payload.token);
         localStorage.setItem("role", res.payload.role.toUpperCase());
-
+        toast.success(`"${res.payload.role} Login Successfully... "`)
         if (res.payload.role.toUpperCase() === "ADMIN") {
           navigate("/admin/admin-dashboard");
         } else {

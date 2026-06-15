@@ -2,15 +2,16 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 
 import OfficeManagementApplication from "./OfficeManagementApplication";
-import "../src/assets/CStyleSheet/login.css";
-import "../src/assets/CStyleSheet/signup.css";
-import "../src/assets/CStyleSheet/navbar.css";
-import "../src/assets/CStyleSheet/adminProfile.css";
-import "../src/assets/CStyleSheet/sidebar.css";
-import "../src/assets/CStyleSheet/adminDashboard.css";
-import "../src/assets/CStyleSheet/footer.css";
-import "../src/assets/CStyleSheet/employee.css";
-import "../src/assets/CStyleSheet/task.css"
+import "../src/assets/AllPagesCss/login.css";
+import "../src/assets/AllPagesCss/signup.css";
+import "../src/assets/AllPagesCss/navbar.css";
+import "../src/assets/AllPagesCss/adminProfile.css";
+import "../src/assets/AllPagesCss/sidebar.css";
+import "../src/assets/AllPagesCss/adminDashboard.css";
+import "../src/assets/AllPagesCss/footer.css";
+// import "../src/assets/AllPagesCss/employee.css";
+// import "../src/assets/AllPagesCss/task.css"
+import "../src/assets/AllPagesCss/globalTable.css"
 
 
 import { BrowserRouter } from "react-router-dom";

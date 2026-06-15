@@ -301,7 +301,7 @@ const CreateTaskPopup = ({
                         <Col md={4}>
                             <Form.Group className="mb-3">
                                 <Form.Label>
-                                    Assign Employee
+                                    Assign User
                                 </Form.Label>
 
                                 <Form.Select

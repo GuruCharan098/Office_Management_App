@@ -37,7 +37,7 @@ function Sidebar({ role }) {
       icon: <FaTasks />,
     },
     {
-      name: "Mark Attendance",
+      name: "Attendance Records",
       path: "/admin/attendance",
       icon: <FaCalendarCheck />,
     },

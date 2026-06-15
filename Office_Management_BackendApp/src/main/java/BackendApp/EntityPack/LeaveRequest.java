@@ -1,6 +1,8 @@
 package BackendApp.EntityPack;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
+
 import java.time.LocalDate;
 
 @Entity
@@ -11,24 +13,31 @@ public class LeaveRequest {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Column(nullable = false)
     private String leaveType;
 
+    @Column(nullable = false)
     private LocalDate startDate;
 
+    @Column(nullable = false)
     private LocalDate endDate;
 
     @Column(length = 1000)
     private String reason;
 
     @Enumerated(EnumType.STRING)
-    private LeaveStatus status;
+    @Column(nullable = false)
+    private LeaveStatus status = LeaveStatus.PENDING;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "user_id")
+    @JoinColumn(name = "user_id", nullable = false)
+    @JsonIgnore
     private User user;
 
     public LeaveRequest() {
     }
+
+    // ================= GETTERS & SETTERS =================
 
     public Long getId() {
         return id;
